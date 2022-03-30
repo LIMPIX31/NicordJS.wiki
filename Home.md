@@ -1,5 +1,3 @@
-## NicordJS - is a library to simplify the creation of Discord bots
-
 ### A simple generalized example
 
 ```ts
